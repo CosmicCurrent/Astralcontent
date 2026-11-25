@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Athena's Not So Secret Society</title>
+<script>
+  var ios = "https://apps.apple.com/app/id6821595349";
+  var android = "https://play.google.com/store/apps/details?id=com.bextoftspiritualguidance.athena";
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (isIOS) { window.location.replace(ios); }
+  else if (/Android/i.test(ua)) { window.location.replace(android); }
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         font-family: Georgia, serif; color: #fff; text-align: center;
+         background: linear-gradient(135deg, #FF5FA2, #E14FD8 50%, #8A3DF0); }
+  .moon { font-size: 56px; color: #FFE7A3; }
+  h1 { font-weight: normal; margin: 8px 0 24px; }
+  a { display: block; margin: 12px auto; padding: 14px 24px; max-width: 260px; border-radius: 30px;
+      background: #fff; color: #8A3DF0; text-decoration: none; font-family: Helvetica, Arial, sans-serif; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="moon">&#9790;</div>
+    <h1>Athena's Not So Secret Society</h1>
+    <a href="https://apps.apple.com/app/id6821595349">Download on the App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.bextoftspiritualguidance.athena">Get it on Google Play</a>
+  </div>
+</body>
+</html>
